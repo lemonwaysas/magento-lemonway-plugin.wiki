@@ -7,9 +7,9 @@ Systeme => Configuration => Lemonway dans la colonne de gauche
 |Login de production de l'API|society|
 |Mot de passe de production de l'API|Le mot de passe fourni par Lemonway| 
 |L'ID de votre wallet |Il s'agit du wallet qui sera crédité des paiements entrants. Vous devez le créer sur le BO Lemonway.| 
-| Url du service Directkit|Url de **service** de l'API **DIRECTKIT** fourni par lemonway|   
+| Url du service Directkit XML|Url de **service** de l'API **DIRECTKIT XML** fourni par lemonway|   
 |Url du service Webkit|Url de **service** de l'API **WEBKIT** fourni par lemonway|  
-|Url de test du service Directkit|Url de **TEST** de l'API **DIRECTKIT** fourni par lemonway|  
+|Url de test du service Directkit XML|Url de **TEST** de l'API **DIRECTKIT XML** fourni par lemonway|  
 |Url de test du service Webkit|Url de **TEST** de l'API **WEBKIT** fourni par lemonway|  
 |Activer le mode test|Les appels à l'API se feront sur l'url de test et avec vos identifiants de test.|  
 
